@@ -1,0 +1,15 @@
+test_expired_approval_refused (test_approval.ApprovalNegativeTests.test_expired_approval_refused) ... ok
+test_plan_dedupes_items (test_approval.ApprovalNegativeTests.test_plan_dedupes_items) ... ok
+test_reapply_is_noop (test_approval.ApprovalNegativeTests.test_reapply_is_noop) ... ok
+test_self_approval_refused (test_approval.ApprovalNegativeTests.test_self_approval_refused) ... ok
+test_tampered_plan_refused (test_approval.ApprovalNegativeTests.test_tampered_plan_refused) ... ok
+test_crash_after_read_loses_batch_and_reconciler_finds_it (test_lab.Hatchet5527.test_crash_after_read_loses_batch_and_reconciler_finds_it) ... ok
+test_negative_executed_but_unmarked_is_never_reenqueued (test_lab.Hatchet5527.test_negative_executed_but_unmarked_is_never_reenqueued) ... ok
+test_negative_live_engine_not_flagged_as_lost (test_lab.Hatchet5527.test_negative_live_engine_not_flagged_as_lost) ... ok
+test_negative_within_lease_not_flagged (test_lab.Hatchet5527.test_negative_within_lease_not_flagged) ... ok
+test_trial_loses_exactly_one_batch (test_lab.Hatchet5527.test_trial_loses_exactly_one_batch) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.005s
+
+OK
